@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-bottom: 31px;
+  font-family: "Myriad Pro", "PT Sans", "Segoe UI", Arial, sans-serif;
+  color: #2c2c2c;
+}
+
+/* Фиксированная ширина 1280px, по центру экрана */
+.page {
+  width: 1280px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ---------- Header ---------- */
+.header {
+  padding-top: 49px;
+}
+
+.logo {
+  display: inline-block;
+  margin-bottom: 45px;
+  font-size: 86px;
+  line-height: 86px;
+  color: #000000;
+}
+
+.logo__accent {
+  color: #4bcaff;
+}
+
+/* ---------- Верхнее меню (по центру блока) ---------- */
+.top-menu {
+  height: 68px;
+  background-color: #35444f;
+  text-align: center;
+  font-size: 0; /* убирает пробелы между inline-block */
+}
+
+.top-menu__link {
+  display: inline-block;
+  padding: 0 40px;
+  border-left: 1px solid transparent;
+  border-right: 1px solid transparent;
+  font-size: 22px;
+  line-height: 68px;
+  color: #ffffff;
+}
+
+.top-menu__link:hover,
+.top-menu__link--active {
+  background-color: #222f3a;
+  border-left-color: #818181;
+  border-right-color: #818181;
+}
+
+/* ---------- Основная часть ---------- */
+.main {
+  margin-top: 52px;
+  padding-bottom: 48px;
+  font-size: 0; /* убирает пробелы между inline-block */
+}
+
+.side-menu {
+  display: inline-block;
+  vertical-align: top;
+  width: 344px;
+  border: 1px solid #35444f;
+}
+
+.side-menu__link {
+  display: block;
+  height: 79.4px;
+  padding-left: 42px;
+  font-size: 24px;
+  line-height: 79.4px;
+  color: #485863;
+}
+
+.side-menu__link--active {
+  padding-left: 70px;
+}
+
+.side-menu__link:hover,
+.side-menu__link--active {
+  background-color: #dbdbdb;
+  color: #000000;
+}
+
+.content {
+  display: inline-block;
+  vertical-align: top;
+  width: 884px;
+  margin-left: 52px;
+}
+
+/* Рамка с картинкой: картинка по центру по горизонтали и вертикали */
+.frame {
+  height: 529px;
+  border: 1px solid #35444f;
+  text-align: center;
+  overflow: hidden;
+}
+
+.frame::before {
+  content: "";
+  display: inline-block;
+  height: 100%;
+  vertical-align: middle;
+}
+
+.frame__img {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 100%;
+  transition: transform 0.4s ease;
+}
+
+.frame:hover .frame__img {
+  transform: scale(1.1);
+}
+
+.text {
+  padding: 46px 30px 0;
+  font-size: 17px;
+  line-height: 24px;
+}
+
+.text p {
+  margin: 0 0 24px;
+}
+
+.text p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  height: 69px;
+  background-color: #b4b7ba;
+  font-size: 0; /* убирает пробелы между inline-block */
+}
+
+.footer-menu {
+  display: inline-block;
+  vertical-align: top;
+  width: 75%;
+  padding-left: 42px;
+}
+
+.footer-menu__link {
+  display: inline-block;
+  margin-right: 24px;
+  font-size: 24px;
+  line-height: 69px;
+  color: #0c1927;
+}
+
+.footer-menu__link:hover,
+.footer-menu__link--active {
+  color: #3181a6;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.copyright {
+  display: inline-block;
+  vertical-align: top;
+  width: 25%;
+  margin: 0;
+  padding-right: 35px;
+  text-align: right;
+  font-size: 22px;
+  line-height: 69px;
+  color: #010101;
+}
